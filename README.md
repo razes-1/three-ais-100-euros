@@ -35,7 +35,7 @@ There is no overall winner. Each league and amount has its own table.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Same message and<br>practice prices] --> B[Each AI writes<br>its strategies alone]
     B --> C[Test on 2026 and<br>one chance to change]
     C --> D[Lock: a fingerprint<br>of every file]
